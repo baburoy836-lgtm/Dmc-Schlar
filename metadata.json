@@ -1,0 +1,7 @@
+{
+  "name": "StaffSync Attendance Pro",
+  "description": "A high-performance staff attendance management system featuring role-based access control, real-time tracking, and automated reporting.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
